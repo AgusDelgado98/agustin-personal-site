@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,480;0,9..144,560;1,9..144,480&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261214" />
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">Saltar al contenido principal</a>
@@ -190,11 +190,10 @@
               <div class="knowledge-graph">
                 <svg viewBox="0 0 100 96" preserveAspectRatio="none" aria-hidden="true">
                   <path data-connects="data ai" d="M25 16H75" />
-                  <path data-connects="data ops" d="M25 16V80" />
+                  <path data-connects="data ops" d="M25 16L50 80" />
                   <path data-connects="software data" d="M50 48L25 16" />
                   <path data-connects="software ai" d="M50 48L75 16" />
-                  <path data-connects="software ops" d="M50 48L25 80" />
-                  <path data-connects="software security" d="M50 48L75 80" />
+                  <path data-connects="software ops" d="M50 48V80" />
                 </svg>
                 <button class="map-node map-node-data" type="button" data-connection="data" data-label="mapData" aria-pressed="false">
                   <span data-i18n="mapData">Análisis de datos</span>
@@ -208,14 +207,10 @@
                 <button class="map-node map-node-ops" type="button" data-connection="ops" data-label="mapOps" aria-pressed="false">
                   <span data-i18n="mapOps">Operaciones</span>
                 </button>
-                <button class="map-node map-node-security" type="button" data-connection="security" data-label="mapSecurity" aria-pressed="false">
-                  <span data-i18n="mapSecurity">Ciberseguridad</span>
-                  <small data-i18n="mapTraining">En formación</small>
-                </button>
               </div>
               <div class="map-readout" aria-live="polite">
                 <p class="body-text" data-i18n="mapSoftwareText">Uso Power BI para comunicar resultados y dar seguimiento a indicadores operativos.</p>
-                <p class="map-related" data-i18n="mapSoftwareRelated">Se conecta con datos, IA, operaciones y ciberseguridad.</p>
+                <p class="map-related" data-i18n="mapSoftwareRelated">Se conecta con datos, IA y operaciones.</p>
               </div>
             </section>
           </div>
@@ -491,6 +486,6 @@
     </footer>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261214"></script>
 </body>
 </html>

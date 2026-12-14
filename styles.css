@@ -327,11 +327,9 @@ img { max-width: 100%; }
   border: 1px solid var(--line); border-radius: 13px; background: var(--paper);
   font-size: .86rem; font-weight: 700; line-height: 1.25; cursor: pointer; text-wrap: balance;
 }
-.map-node small { display: block; margin-top: 3px; color: var(--muted); font-size: .73rem; font-weight: 600; }
 .map-node.is-related { border-color: var(--gold-deep); }
 .map-node[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-.map-node[aria-pressed="true"] small { color: var(--on-accent-muted); }
-.map-node-software { grid-column: 1 / -1; }
+.map-node-software, .map-node-ops { grid-column: 1 / -1; }
 .map-readout { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 8px; }
 .map-readout .map-related { margin: 6px 0 0; color: var(--muted); font-size: .85rem; }
 
