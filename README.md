@@ -28,7 +28,7 @@ Diseño editorial (verde profundo, grafito, marfil y acentos dorados) organizado
 Todos con SVG nativo (sin librerías):
 
 1. **Hero — campo de puntos**: la trama cubre todo el hero y el puntero destaca hasta tres puntos cercanos. El fondo es estático en pantallas táctiles y con `prefers-reduced-motion`.
-2. **Mi recorrido** (Inicio): una transición visual que representa Operaciones → Analítica de datos → Ciencia de Datos e IA → Desarrollo de software mediante una distribución de puntos. Cada etapa resalta sus conexiones al pasar el cursor, recibir el foco o tocar su título.
+2. **Mi recorrido** (Inicio): una transición visual que representa Administración → Analítica de datos → Ciencia de Datos e IA → Visualización y BI mediante una distribución de puntos. Cada etapa resalta sus conexiones al pasar el cursor, recibir el foco o tocar su título.
 3. **Intereses y pensamiento**: cinco ideas (Problemas reales, Experimentación, Modelado, IA con propósito, Impacto) en una lista accesible con panel de detalle y una constelación decorativa de fondo. Al pasar el mouse, enfocar con teclado o tocar en móvil, se revela una frase breve.
 
 Ninguno de estos elementos representa datos medidos reales — son abstracciones conceptuales.
